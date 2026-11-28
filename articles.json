@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T15:40:17Z",
+  "updated_at": "2026-11-28T14:36:32Z",
   "count": 60,
   "articles": [
     {
@@ -320,8 +320,8 @@
       "description": "In 1991, a 21-year-old student in Helsinki posted a message online saying he was building a free...",
       "url": "https://dev.to/akhourianmolkumar/one-man-built-linux-in-a-bedroom-another-blew-up-three-rockets-both-are-my-idols-whos-yours-1e09",
       "source": "dev.to",
-      "points": 84,
-      "comments": 209,
+      "points": 95,
+      "comments": 226,
       "published_at": "2026-11-24T04:00:44Z",
       "summary": "",
       "category": "all",
@@ -367,6 +367,19 @@
       "tags": []
     },
     {
+      "id": "devto-5110658",
+      "title": "10 Prompt Engineering Tools I Think Every Developer Should Know",
+      "description": "A prompt that works perfectly in a quick test can completely change its behavior when you add more...",
+      "url": "https://dev.to/devstackhub/10-prompt-engineering-tools-i-think-every-developer-should-know-1lia",
+      "source": "dev.to",
+      "points": 54,
+      "comments": 33,
+      "published_at": "2026-11-24T18:30:15Z",
+      "summary": "",
+      "category": "all",
+      "tags": []
+    },
+    {
       "id": "hn-40151104",
       "title": "Apple Releases Open Source AI Models That Run On-Device",
       "description": "",
@@ -375,32 +388,6 @@
       "points": 54,
       "comments": 13,
       "published_at": "2024-04-24T23:17:03Z",
-      "summary": "",
-      "category": "all",
-      "tags": []
-    },
-    {
-      "id": "devto-5110658",
-      "title": "10 Prompt Engineering Tools I Think Every Developer Should Know",
-      "description": "A prompt that works perfectly in a quick test can completely change its behavior when you add more...",
-      "url": "https://dev.to/devstackhub/10-prompt-engineering-tools-i-think-every-developer-should-know-1lia",
-      "source": "dev.to",
-      "points": 53,
-      "comments": 31,
-      "published_at": "2026-11-24T18:30:15Z",
-      "summary": "",
-      "category": "all",
-      "tags": []
-    },
-    {
-      "id": "devto-5082880",
-      "title": "A VS Code extension to turn any free chatbot in your browser into an AI agent",
-      "description": "If you've ever pasted ten files into ChatGPT, asked for a fix, then manually copied the result back...",
-      "url": "https://dev.to/effessdev/a-vs-code-extension-to-turn-any-free-chatbot-website-into-an-ai-agent-kind-of-1n21",
-      "source": "dev.to",
-      "points": 53,
-      "comments": 57,
-      "published_at": "2026-11-21T11:49:40Z",
       "summary": "",
       "category": "all",
       "tags": []
@@ -450,7 +437,7 @@
       "description": "Why I Stopped Overthinking Replies (and Deployments)   For the first time, I'm not writing...",
       "url": "https://dev.to/startupcafe/how-one-blind-reply-on-x-took-me-to-deepminds-london-hq-twice-31ff",
       "source": "dev.to",
-      "points": 37,
+      "points": 38,
       "comments": 19,
       "published_at": "2026-11-24T07:16:26Z",
       "summary": "",
@@ -471,14 +458,27 @@
       "tags": []
     },
     {
-      "id": "devto-5031605",
-      "title": "Test the npm Package, Not Just the Monorepo",
-      "description": "A tracing adapter can pass its internal tests while capturing nothing in an installed...",
-      "url": "https://dev.to/gde/test-the-npm-package-not-just-the-monorepo-2j1e",
+      "id": "devto-5131295",
+      "title": "How I built my own OS",
+      "description": "I run my own operating system now. Not a fork with a new wallpaper and a different logo in the...",
+      "url": "https://dev.to/cloudwerx/how-i-built-my-own-os-942",
       "source": "dev.to",
-      "points": 33,
-      "comments": 17,
-      "published_at": "2026-11-21T14:20:00Z",
+      "points": 34,
+      "comments": 15,
+      "published_at": "2026-11-27T09:12:07Z",
+      "summary": "",
+      "category": "all",
+      "tags": []
+    },
+    {
+      "id": "devto-5102606",
+      "title": "I tested my ML model honestly. It beat \"good issue\" labels by 43%.",
+      "description": "My first open source contribution took a week to write and never got merged. The code wasn't the...",
+      "url": "https://dev.to/harsh0641/i-tested-my-ml-model-honestly-it-beat-good-issue-labels-by-43-1n18",
+      "source": "dev.to",
+      "points": 29,
+      "comments": 10,
+      "published_at": "2026-11-23T18:59:14Z",
       "summary": "",
       "category": "all",
       "tags": []
@@ -497,14 +497,14 @@
       "tags": []
     },
     {
-      "id": "devto-5102606",
-      "title": "I tested my ML model honestly. It beat \"good issue\" labels by 43%.",
-      "description": "My first open source contribution took a week to write and never got merged. The code wasn't the...",
-      "url": "https://dev.to/harsh0641/i-tested-my-ml-model-honestly-it-beat-good-issue-labels-by-43-1n18",
+      "id": "devto-5115557",
+      "title": "Inside APIC: The Full Engineering Teardown of a Free Photo Editor & Background Remover That Runs 100% On Your Device",
+      "description": "Inside APIC            The complete engineering story behind the free, private, on-device...",
+      "url": "https://dev.to/akhouri-systems/inside-apic-the-full-engineering-teardown-of-a-free-photo-editor-background-remover-that-runs-5h33",
       "source": "dev.to",
       "points": 28,
-      "comments": 10,
-      "published_at": "2026-11-23T18:59:14Z",
+      "comments": 42,
+      "published_at": "2026-11-25T10:34:42Z",
       "summary": "",
       "category": "all",
       "tags": []
@@ -518,19 +518,6 @@
       "points": 28,
       "comments": 12,
       "published_at": "2024-03-12T09:09:08Z",
-      "summary": "",
-      "category": "all",
-      "tags": []
-    },
-    {
-      "id": "devto-5115557",
-      "title": "Inside APIC: The Full Engineering Teardown of a Free Photo Editor & Background Remover That Runs 100% On Your Device",
-      "description": "Inside APIC            The complete engineering story behind the free, private, on-device...",
-      "url": "https://dev.to/akhouri-systems/inside-apic-the-full-engineering-teardown-of-a-free-photo-editor-background-remover-that-runs-5h33",
-      "source": "dev.to",
-      "points": 27,
-      "comments": 41,
-      "published_at": "2026-11-25T10:34:42Z",
       "summary": "",
       "category": "all",
       "tags": []
@@ -601,19 +588,6 @@
       "tags": []
     },
     {
-      "id": "devto-5131295",
-      "title": "How I built my own OS",
-      "description": "I run my own operating system now. Not a fork with a new wallpaper and a different logo in the...",
-      "url": "https://dev.to/cloudwerx/how-i-built-my-own-os-942",
-      "source": "dev.to",
-      "points": 21,
-      "comments": 1,
-      "published_at": "2026-11-27T09:12:07Z",
-      "summary": "",
-      "category": "all",
-      "tags": []
-    },
-    {
       "id": "devto-5089729",
       "title": "cueback: What If Tutorials Waited for You?",
       "description": "This is a submission for the Presage SmartSpectra SDK Challenge           What I Built   You're...",
@@ -666,14 +640,14 @@
       "tags": []
     },
     {
-      "id": "devto-5122070",
-      "title": "Is Data Science Worth It for Developers? My Honest Take",
-      "description": "Data science is absolutely worth it for most developers, provided you're targeting a specific problem...",
-      "url": "https://dev.to/wpwebinfotech/is-data-science-worth-it-for-developers-my-honest-take-4gmp",
+      "id": "devto-5126766",
+      "title": "Benchmarking Gemma 4 E2B with Long Contexts",
+      "description": "Gemma 4 E2B loses most of a long document: as served on an 8 GB RTX 3050 it found 52 of 80 hidden facts at 16k tokens and 14 at 32k. Thinking on helps and still leaves it short. Keep its documents under 16k tokens, or use the 12B.",
+      "url": "https://dev.to/gde/benchmarking-gemma-4-e2b-with-long-contexts-1jb9",
       "source": "dev.to",
       "points": 13,
-      "comments": 5,
-      "published_at": "2026-11-26T06:30:34Z",
+      "comments": 3,
+      "published_at": "2026-11-26T18:18:41Z",
       "summary": "",
       "category": "all",
       "tags": []
@@ -705,6 +679,19 @@
       "tags": []
     },
     {
+      "id": "devto-5122070",
+      "title": "Is Data Science Worth It for Developers? My Honest Take",
+      "description": "Data science is absolutely worth it for most developers, provided you're targeting a specific problem...",
+      "url": "https://dev.to/wpwebinfotech/is-data-science-worth-it-for-developers-my-honest-take-4gmp",
+      "source": "dev.to",
+      "points": 13,
+      "comments": 5,
+      "published_at": "2026-11-26T06:30:34Z",
+      "summary": "",
+      "category": "all",
+      "tags": []
+    },
+    {
       "id": "devto-5109048",
       "title": "git bisect doesn't work on lockfiles — so I built whichdep",
       "description": "Your CI was green yesterday. Today a Dependabot PR, a cargo update, or a fresh install bumped 15...",
@@ -713,19 +700,6 @@
       "points": 13,
       "comments": 19,
       "published_at": "2026-11-24T15:24:30Z",
-      "summary": "",
-      "category": "all",
-      "tags": []
-    },
-    {
-      "id": "devto-5126766",
-      "title": "Benchmarking Gemma 4 E2B with Long Contexts",
-      "description": "Gemma 4 E2B loses most of a long document: as served on an 8 GB RTX 3050 it found 52 of 80 hidden facts at 16k tokens and 14 at 32k. Thinking on helps and still leaves it short. Keep its documents under 16k tokens, or use the 12B.",
-      "url": "https://dev.to/gde/benchmarking-gemma-4-e2b-with-long-contexts-1jb9",
-      "source": "dev.to",
-      "points": 11,
-      "comments": 1,
-      "published_at": "2026-11-26T18:18:41Z",
       "summary": "",
       "category": "all",
       "tags": []
@@ -770,14 +744,40 @@
       "tags": []
     },
     {
+      "id": "devto-5131606",
+      "title": "I Built a Programming Language in Bhojpuri from Scratch Using Go",
+      "description": "I Built a Programming Language in Bhojpuri from Scratch Using Go   Nobody asked for a...",
+      "url": "https://dev.to/official_fire/i-built-a-programming-language-in-bhojpuri-from-scratch-using-go-3fcl",
+      "source": "dev.to",
+      "points": 10,
+      "comments": 6,
+      "published_at": "2026-11-27T09:59:11Z",
+      "summary": "",
+      "category": "all",
+      "tags": []
+    },
+    {
       "id": "devto-5125042",
       "title": "8 months. 287 signups. One payment of $19.99.",
       "description": "On 25 November someone I have never met found my website, used it for seven minutes, and paid $19.99...",
       "url": "https://dev.to/muhayminbinmehmood/8-months-287-signups-one-payment-of-1999-4i9c",
       "source": "dev.to",
       "points": 9,
-      "comments": 8,
+      "comments": 11,
       "published_at": "2026-11-26T13:30:21Z",
+      "summary": "",
+      "category": "all",
+      "tags": []
+    },
+    {
+      "id": "devto-5094143",
+      "title": "I let Claude Code work alone for 8 hours. Here is the hook that made it safe",
+      "description": "I wanted Claude Code to keep working while I was away. Not \"keep chatting\", actually work: take a...",
+      "url": "https://dev.to/yatuk/i-let-claude-code-work-alone-for-8-hours-here-is-the-hook-that-made-it-safe-fje",
+      "source": "dev.to",
+      "points": 9,
+      "comments": 8,
+      "published_at": "2026-11-22T14:13:37Z",
       "summary": "",
       "category": "all",
       "tags": []
