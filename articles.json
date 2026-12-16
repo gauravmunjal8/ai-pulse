@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:39:18Z",
+  "updated_at": "2026-12-16T16:22:09Z",
   "count": 60,
   "articles": [
     {
@@ -11,11 +11,10 @@
       "points": 1574,
       "comments": 889,
       "published_at": "2019-11-13T23:17:23Z",
-      "summary": "John Carmack announces he is shifting his focus to working on artificial general intelligence (AGI). This signals growing interest from top technologists in pursuing AGI as an achievable near-term goal, potentially accelerating development timelines.",
-      "category": "all",
+      "summary": "John Carmack announced he is shifting focus to work on artificial general intelligence (AGI) development. This represents a significant commitment from a legendary game developer to the AI field and signals growing momentum in AGI research efforts.",
+      "category": "research",
       "tags": [
-        "Research",
-        "Agent"
+        "Research"
       ]
     },
     {
@@ -24,10 +23,10 @@
       "description": "",
       "url": "https://openface.co/",
       "source": "openface.co",
-      "points": 1010,
+      "points": 1011,
       "comments": 185,
       "published_at": "2026-12-11T08:57:01Z",
-      "summary": "OpenFace launches a permanent archive designed to preserve open-source AI models from being lost or deleted. This addresses a critical infrastructure gap for the open-source AI community, ensuring long-term availability of important models and research.",
+      "summary": "OpenFace launched a permanent archive dedicated to preserving open-source AI models for long-term access and reproducibility. This initiative addresses the critical challenge of model permanence and accessibility in the rapidly evolving open-source AI ecosystem.",
       "category": "opensource",
       "tags": [
         "Open Source"
@@ -42,7 +41,7 @@
       "points": 800,
       "comments": 1381,
       "published_at": "2026-06-03T17:51:37Z",
-      "summary": "Ted Chiang argues that artificial intelligence systems are not conscious despite their advanced capabilities. This philosophical perspective contributes to ongoing debates about AI consciousness and what consciousness actually means in relation to AI systems.",
+      "summary": "Ted Chiang published an article arguing that artificial intelligence systems are not conscious despite their impressive capabilities. This philosophical perspective contributes to ongoing debates about AI consciousness and the need for realistic assessments of current AI limitations.",
       "category": "research",
       "tags": [
         "Research",
@@ -58,7 +57,7 @@
       "points": 595,
       "comments": 211,
       "published_at": "2020-01-04T08:02:49Z",
-      "summary": "The U.S. government has implemented restrictions on exporting AI software as part of national security strategy. This move reflects geopolitical concerns about AI advancement and represents increased government regulation of the AI industry.",
+      "summary": "The U.S. government implemented new export restrictions on artificial intelligence software to maintain technological advantage and address national security concerns. These regulations could reshape the global AI landscape and impact international collaboration and competition.",
       "category": "all",
       "tags": [
         "Business"
@@ -73,7 +72,7 @@
       "points": 568,
       "comments": 780,
       "published_at": "2024-08-20T01:13:23Z",
-      "summary": "Coverage suggests that artificial intelligence hype is declining from peak levels. This indicates market maturation and shift toward more realistic expectations about AI capabilities and timelines.",
+      "summary": "Interest and hype around artificial intelligence has begun declining from its peak levels. This market correction reflects more realistic assessments of AI capabilities and timelines after a period of inflated expectations.",
       "category": "all",
       "tags": [
         "Business"
@@ -88,11 +87,11 @@
       "points": 560,
       "comments": 164,
       "published_at": "2018-10-15T13:26:14Z",
-      "summary": "M.I.T. announces plans to establish a college dedicated to artificial intelligence, backed by $1 billion in funding. This major institutional commitment signals academic recognition of AI's importance and aims to accelerate AI research and education.",
-      "category": "funding",
+      "summary": "MIT announced plans to establish a dedicated college for artificial intelligence with $1 billion in backing. This institutional investment underscores AI's importance in higher education and signals long-term commitment to AI research and talent development.",
+      "category": "research",
       "tags": [
-        "Funding",
-        "Research"
+        "Research",
+        "Funding"
       ]
     },
     {
@@ -104,7 +103,7 @@
       "points": 540,
       "comments": 49,
       "published_at": "2016-10-08T17:27:17Z",
-      "summary": "Artificial intelligence lecture videos have been made available as educational resources. This democratizes AI education, making learning resources more accessible to students and practitioners.",
+      "summary": "Video lectures on artificial intelligence have been made available as educational resources. This content democratizes access to AI knowledge for students and practitioners seeking to deepen their understanding.",
       "category": "research",
       "tags": [
         "Research"
@@ -119,7 +118,7 @@
       "points": 502,
       "comments": 339,
       "published_at": "2018-05-10T16:28:03Z",
-      "summary": "Carnegie Mellon University launches a dedicated undergraduate degree program in artificial intelligence. This represents formal academic recognition of AI as a core discipline and signals growing career opportunities in the field.",
+      "summary": "Carnegie Mellon University launched an undergraduate degree program focused specifically on artificial intelligence. This development reflects AI's maturation as a core academic discipline and addresses growing demand for trained AI professionals.",
       "category": "research",
       "tags": [
         "Research"
@@ -134,10 +133,11 @@
       "points": 439,
       "comments": 323,
       "published_at": "2021-09-02T17:26:09Z",
-      "summary": "AI is being applied to breast cancer screening through image analysis capabilities. This demonstrates AI's practical medical applications and potential to improve diagnostic accuracy in healthcare.",
+      "summary": "Researchers are applying artificial intelligence techniques to improve breast cancer screening through enhanced image analysis. This medical application demonstrates AI's practical value in healthcare and could improve early detection outcomes.",
       "category": "research",
       "tags": [
-        "Research"
+        "Research",
+        "Image/Video"
       ]
     },
     {
@@ -149,11 +149,10 @@
       "points": 430,
       "comments": 297,
       "published_at": "2015-04-16T05:21:03Z",
-      "summary": "A 14-year-old developer has created an AI bot, showcasing the accessibility of AI development tools. This highlights how modern AI frameworks are enabling younger developers to participate in AI innovation.",
+      "summary": "A 14-year-old developer created and shared an artificial intelligence bot, showcasing early talent and democratization of AI development tools. This demonstrates how accessible AI programming has become for younger developers.",
       "category": "opensource",
       "tags": [
-        "Open Source",
-        "LLM"
+        "Open Source"
       ]
     },
     {
@@ -165,7 +164,7 @@
       "points": 389,
       "comments": 240,
       "published_at": "2017-09-02T12:24:35Z",
-      "summary": "Article explores the question of where artificial general intelligence will originate. This addresses key strategic questions about which organizations and approaches are most likely to achieve AGI first.",
+      "summary": "An article explores the origins and potential sources of artificial general intelligence development. This speculative piece contributes to ongoing discussions about which organizations and approaches may achieve AGI first.",
       "category": "research",
       "tags": [
         "Research"
@@ -180,11 +179,10 @@
       "points": 378,
       "comments": 492,
       "published_at": "2023-02-03T06:01:47Z",
-      "summary": "John Carmack discusses his alternative approach to achieving artificial general intelligence. This provides insights into different technical strategies for AGI development beyond mainstream approaches.",
+      "summary": "John Carmack's approach to achieving artificial general intelligence emphasizes a different technical path than mainstream approaches. His alternative methodology could influence how the AI research community thinks about AGI development strategies.",
       "category": "research",
       "tags": [
-        "Research",
-        "Agent"
+        "Research"
       ]
     },
     {
@@ -196,7 +194,7 @@
       "points": 374,
       "comments": 236,
       "published_at": "2026-07-24T19:45:10Z",
-      "summary": "Opus 5 has achieved the top ranking on the Artificial Analysis Intelligence Leaderboard. This indicates significant performance advancement in LLM capabilities and competitive progress in model development.",
+      "summary": "Opus 5 achieved the top ranking on Artificial Analysis Intelligence Leaderboard, demonstrating superior performance among leading AI models. This milestone highlights competitive progress in LLM development and benchmarking.",
       "category": "llm",
       "tags": [
         "LLM"
@@ -211,7 +209,7 @@
       "points": 358,
       "comments": 255,
       "published_at": "2024-01-31T19:32:14Z",
-      "summary": "Mistral's CEO confirms the emergence of a new open-source AI model that approaches GPT-4 level performance. This demonstrates strong progress in open-source model capabilities and intensifying competition in the LLM space.",
+      "summary": "Mistral's CEO confirmed an impending release of a new open-source AI model that rivals GPT-4 performance levels. This development intensifies competition in the open-source LLM space and democratizes access to frontier-class models.",
       "category": "opensource",
       "tags": [
         "Open Source",
@@ -227,11 +225,11 @@
       "points": 352,
       "comments": 199,
       "published_at": "2014-01-27T00:40:54Z",
-      "summary": "Google acquires DeepMind, a leading AI research startup, for $400 million. This major acquisition consolidates AI talent and research at Google, strengthening its position in AI development.",
+      "summary": "Google acquired artificial intelligence startup DeepMind for $400 million, marking a major strategic investment in AI research. This acquisition strengthens Google's AI capabilities and demonstrates the high valuations placed on cutting-edge AI research teams.",
       "category": "google",
       "tags": [
         "Acquisition",
-        "Research"
+        "Funding"
       ]
     },
     {
@@ -243,11 +241,11 @@
       "points": 352,
       "comments": 97,
       "published_at": "2025-03-10T09:50:33Z",
-      "summary": "An article on probabilistic artificial intelligence approaches. Probabilistic AI represents an alternative paradigm to deterministic methods, offering better uncertainty quantification and robustness in AI systems.",
+      "summary": "Article discusses probabilistic approaches to artificial intelligence as an alternative paradigm to traditional deterministic methods. Probabilistic AI enables systems to reason under uncertainty and provide confidence estimates, which is crucial for safety-critical applications and more robust decision-making in real-world scenarios.",
       "category": "research",
       "tags": [
         "Research",
-        "LLM"
+        "Safety"
       ]
     },
     {
@@ -259,7 +257,7 @@
       "points": 343,
       "comments": 417,
       "published_at": "2026-08-12T16:54:25Z",
-      "summary": "Grok 4.6 achieved a score of 61 on the Artificial Analysis Intelligence Index benchmark. This performance metric demonstrates Grok's competitive positioning among current large language models.",
+      "summary": "Grok 4.6 achieved a score of 61 on the Artificial Analysis Intelligence Index, demonstrating improved performance on standardized AI benchmarks. This milestone indicates progress in LLM capabilities and competitive positioning among leading AI models in the market.",
       "category": "llm",
       "tags": [
         "LLM"
@@ -274,10 +272,10 @@
       "points": 326,
       "comments": 184,
       "published_at": "2022-06-27T16:41:06Z",
-      "summary": "Meta is inviting researchers to publicly identify and analyze weaknesses in its GPT-3 equivalent model. This adversarial approach to model improvement promotes transparency and collaborative security research in AI development.",
-      "category": "google",
+      "summary": "Meta is opening its GPT-3-equivalent model to researchers for adversarial testing and feedback on vulnerabilities and flaws. This crowdsourced approach to improving AI safety and robustness demonstrates Meta's commitment to transparent development and community-driven quality assurance.",
+      "category": "opensource",
       "tags": [
-        "LLM",
+        "Open Source",
         "Safety"
       ]
     },
@@ -290,7 +288,7 @@
       "points": 305,
       "comments": 288,
       "published_at": "2015-07-27T14:41:56Z",
-      "summary": "AI and robotics researchers released an open letter addressing concerns about autonomous weapons development. The letter highlights ethical and safety implications of deploying autonomous lethal systems.",
+      "summary": "An open letter from AI and robotics researchers raises concerns about the development and deployment of autonomous weapons systems. The letter highlights ethical and safety risks associated with autonomous lethal weapons, calling for international regulations and responsible AI development practices.",
       "category": "robotics",
       "tags": [
         "Robotics",
@@ -306,7 +304,7 @@
       "points": 177,
       "comments": 159,
       "published_at": "2023-07-14T14:45:01Z",
-      "summary": "Meta announced plans to release an open-source commercial AI model. This move increases accessibility of advanced AI capabilities to developers and researchers beyond Meta's ecosystem.",
+      "summary": "Meta announced plans to release an open-source commercial AI model available to the public. This move aims to democratize AI technology and provide alternatives to proprietary solutions, while accelerating innovation across the broader AI community.",
       "category": "opensource",
       "tags": [
         "Open Source",
@@ -322,10 +320,11 @@
       "points": 155,
       "comments": 20,
       "published_at": "2024-02-05T07:41:36Z",
-      "summary": "Article covering methods for running open-source AI models locally using the Ruby programming language. This enables developers to deploy and experiment with AI models without cloud dependencies.",
+      "summary": "A tutorial demonstrates how to run open-source AI models locally using Ruby, making advanced AI capabilities accessible to developers without cloud dependencies. This enables greater privacy, cost savings, and flexibility for applications requiring on-premises AI inference.",
       "category": "opensource",
       "tags": [
-        "Open Source"
+        "Open Source",
+        "LLM"
       ]
     },
     {
@@ -337,7 +336,7 @@
       "points": 153,
       "comments": 27,
       "published_at": "2026-09-18T23:54:42Z",
-      "summary": "Alibaba released an open-source AI model capable of detecting cancer and approximately 150 other medical conditions. This medical AI model expands access to diagnostic AI technology for healthcare applications worldwide.",
+      "summary": "Alibaba released an open-source AI model capable of detecting cancer and approximately 150 other medical conditions. This medical AI breakthrough democratizes diagnostic capabilities and demonstrates how open-source models can accelerate healthcare innovation globally.",
       "category": "opensource",
       "tags": [
         "Open Source",
@@ -353,11 +352,12 @@
       "points": 152,
       "comments": 50,
       "published_at": "2023-05-09T15:45:35Z",
-      "summary": "Meta released an open-source multisensory AI model integrating six different data types (vision, audio, text, etc.). Multi-modal AI advances enable more comprehensive understanding and reasoning across diverse input formats.",
+      "summary": "Meta open-sourced a multisensory AI model that integrates six different types of data inputs for more comprehensive understanding. This multimodal approach expands AI capabilities beyond text and images, enabling richer contextual reasoning for complex real-world applications.",
       "category": "opensource",
       "tags": [
         "Open Source",
-        "Image/Video"
+        "Image/Video",
+        "LLM"
       ]
     },
     {
@@ -369,53 +369,11 @@
       "points": 127,
       "comments": 18,
       "published_at": "2024-06-25T09:17:08Z",
-      "summary": "Article critiquing the classification of AI models as 'open source' and providing a ranking of true openness levels. Many AI models marketed as open-source lack full transparency or reproducibility, requiring better standardization.",
+      "summary": "Article analyzes the varying degrees of openness in AI models labeled as 'open source,' revealing that many restrict commercial use or lack full transparency. The ranking system exposes inconsistencies in how the open-source label is applied, advocating for clearer standards and true openness.",
       "category": "opensource",
       "tags": [
-        "Open Source"
-      ]
-    },
-    {
-      "id": "devto-5246315",
-      "title": "OSS Potluck Party Winner Is... 🏆🐈",
-      "description": "Hoi hoi! 😸  Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉         🍲 Welcome to the OSS...",
-      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
-      "source": "dev.to",
-      "points": 98,
-      "comments": 34,
-      "published_at": "2026-12-13T13:14:32Z",
-      "summary": "Coverage of an open-source software potluck party competition and its winner. Community-driven open-source initiatives foster collaboration and innovation in software development.",
-      "category": "opensource",
-      "tags": [
-        "Open Source"
-      ]
-    },
-    {
-      "id": "devto-5222075",
-      "title": "I'm 13 and I'm building my first C++ app 🥹",
-      "description": "Hi everyone!! 👋  I'm Anmol Akhouri, I'm 13 years old, and today I want to tell you something that is...",
-      "url": "https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3",
-      "source": "dev.to",
-      "points": 95,
-      "comments": 103,
-      "published_at": "2026-12-10T10:39:05Z",
-      "summary": "A 13-year-old shares their experience building their first C++ application. Youth engagement in programming demonstrates growing accessibility of software development at younger ages.",
-      "category": "all",
-      "tags": []
-    },
-    {
-      "id": "devto-5226068",
-      "title": "I'm officially a WordPress Plugin Developer 🎉🐞",
-      "description": "After two blocked accounts, BeeLadybug is finally live on WordPress.org, and I got my Plugin Developer badge 🐝",
-      "url": "https://dev.to/necoz/im-officially-a-wordpress-plugin-developer-pk8",
-      "source": "dev.to",
-      "points": 78,
-      "comments": 57,
-      "published_at": "2026-12-09T21:11:18Z",
-      "summary": "Article about earning a WordPress Plugin Developer badge after successfully publishing a plugin to WordPress.org. Community participation in open-source plugin ecosystems enables developers to contribute production-grade tools.",
-      "category": "opensource",
-      "tags": [
-        "Open Source"
+        "Open Source",
+        "Business"
       ]
     },
     {
@@ -427,26 +385,11 @@
       "points": 66,
       "comments": 10,
       "published_at": "2019-12-09T16:32:26Z",
-      "summary": "Article reviewing top machine learning and deep learning research papers from 2019. Historical research surveys provide context for understanding AI progress and influential methodologies.",
+      "summary": "A compilation reviews top machine learning and deep learning research papers from 2019, highlighting significant advances in the field. This retrospective provides valuable context for understanding how foundational research from that period influenced modern AI development.",
       "category": "research",
       "tags": [
-        "Research"
-      ]
-    },
-    {
-      "id": "devto-5218398",
-      "title": "What Actually Determines AI Agent Runtime",
-      "description": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
-      "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
-      "source": "dev.to",
-      "points": 59,
-      "comments": 49,
-      "published_at": "2026-12-09T09:06:38Z",
-      "summary": "Analysis of factors determining the execution time and runtime efficiency of AI agents. Understanding AI agent performance characteristics is critical for deploying efficient autonomous systems at scale.",
-      "category": "research",
-      "tags": [
-        "Agent",
-        "Research"
+        "Research",
+        "LLM"
       ]
     },
     {
@@ -458,26 +401,10 @@
       "points": 56,
       "comments": 6,
       "published_at": "2021-03-08T14:59:35Z",
-      "summary": "A researcher published a list of machine learning papers with reproducibility issues. The reproducibility crisis in ML research highlights the need for better standards, code release, and documentation practices.",
+      "summary": "An AI researcher published a critical analysis documenting machine learning papers that cannot be reproduced, highlighting systemic issues with reproducibility in AI research. This work emphasizes the need for more rigorous documentation, code release, and standardized evaluation practices across the field.",
       "category": "research",
       "tags": [
-        "Research",
-        "Safety"
-      ]
-    },
-    {
-      "id": "devto-5240194",
-      "title": "100% Green Tests, 0% Ready for Real Code",
-      "description": "72 passing tests felt pretty safe. That was the exact moment I should have started worrying.         ...",
-      "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
-      "source": "dev.to",
-      "points": 55,
-      "comments": 49,
-      "published_at": "2026-12-11T13:07:12Z",
-      "summary": "A developer discovered that 72 passing unit tests provided false confidence in code quality, leading to critical failures in production. This highlights the gap between test coverage and real-world reliability, emphasizing the need for integration testing and stress testing beyond standard unit test suites.",
-      "category": "all",
-      "tags": [
-        "Business"
+        "Research"
       ]
     },
     {
@@ -489,11 +416,11 @@
       "points": 55,
       "comments": 60,
       "published_at": "2023-09-12T00:10:09Z",
-      "summary": "Meta is advancing its open-source AI models to match the capabilities of OpenAI's leading models, aiming to democratize access to frontier AI technology. This competitive move could accelerate open-source AI development and reduce dependence on proprietary closed systems.",
+      "summary": "Meta is engineering its open-source AI model to match the capabilities of OpenAI's most advanced offerings. This competitive effort aims to establish Meta's model as a viable alternative while maintaining the accessibility benefits of open-source distribution.",
       "category": "opensource",
       "tags": [
-        "LLM",
-        "Open Source"
+        "Open Source",
+        "LLM"
       ]
     },
     {
@@ -503,13 +430,11 @@
       "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
       "source": "dev.to",
       "points": 54,
-      "comments": 10,
+      "comments": 11,
       "published_at": "2026-12-13T06:40:04Z",
-      "summary": "A developer created Avanti, a build progress tracker that provides visual feedback on development workflows. The tool addresses the need for better developer experience and visibility into build processes.",
+      "summary": "Article describes Avanti, a build progress tracking tool for developers that provides desktop notifications about project compilation status. While tangentially tech-related, this content is primarily about developer tooling rather than AI technology.",
       "category": "all",
-      "tags": [
-        "Business"
-      ]
+      "tags": []
     },
     {
       "id": "hn-40151104",
@@ -520,11 +445,11 @@
       "points": 54,
       "comments": 13,
       "published_at": "2024-04-24T23:17:03Z",
-      "summary": "Apple has released open-source AI models optimized for on-device inference, eliminating the need for cloud processing. This approach prioritizes user privacy and reduces latency while enabling AI capabilities directly on consumer hardware.",
+      "summary": "Apple released open-source AI models optimized to run directly on-device without requiring cloud connectivity or external servers. This privacy-first approach gives users control over their data while reducing latency and infrastructure costs for AI-powered features.",
       "category": "opensource",
       "tags": [
-        "LLM",
-        "Open Source"
+        "Open Source",
+        "LLM"
       ]
     },
     {
@@ -536,27 +461,11 @@
       "points": 53,
       "comments": 6,
       "published_at": "2026-09-19T04:44:35Z",
-      "summary": "NASA and IBM partnered to create an open-source geospatial AI model for lunar and Earth observation applications. This collaboration combines domain expertise with AI capabilities to advance space exploration and climate monitoring.",
-      "category": "research",
-      "tags": [
-        "Research",
-        "Open Source"
-      ]
-    },
-    {
-      "id": "devto-5260999",
-      "title": "How I Run Two Free Products With 25k+ Users on a $20 Bill",
-      "description": "SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.",
-      "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
-      "source": "dev.to",
-      "points": 51,
-      "comments": 25,
-      "published_at": "2026-12-14T09:15:43Z",
-      "summary": "A developer shares the operational costs and business model behind two free, open-source products (SharePad and PostItUp) with 25k+ users maintained on a minimal budget. The article demonstrates how lean operations and open-source philosophy can create sustainable free products.",
+      "summary": "NASA and IBM partnered to open-source a geospatial AI model for analyzing satellite and earth observation data. This collaborative effort democratizes access to advanced geospatial AI, enabling broader research and applications in climate, disaster response, and environmental monitoring.",
       "category": "opensource",
       "tags": [
         "Open Source",
-        "Business"
+        "Research"
       ]
     },
     {
@@ -568,25 +477,41 @@
       "points": 50,
       "comments": 40,
       "published_at": "2021-12-25T06:21:11Z",
-      "summary": "A Hacker News discussion explores cutting-edge technologies developers are actively using in production. The conversation reflects current industry trends and practical applications of emerging tech.",
+      "summary": "A community discussion thread asking developers about the cutting-edge technologies they currently use in production. The thread serves as a snapshot of the current tech landscape and practitioner preferences.",
       "category": "all",
       "tags": [
-        "Research"
+        "Business"
       ]
     },
     {
-      "id": "devto-5233376",
-      "title": "Show DEV: Building RepoChronology — Watch Any GitHub Repo Morph Its Architecture From Commit #1 (PART: 1)",
-      "description": "GitHub commit history shows what lines changed—not how the system architecture evolved. Here's how I built RepoChronology to turn any public repo into an interactive architectural story.",
-      "url": "https://dev.to/necoz/show-dev-building-repochronology-watch-any-github-repo-morph-its-architecture-from-commit-1-3520",
+      "id": "devto-5243234",
+      "title": "The Main Challenges in Evaluating AI Agent Performance",
+      "description": "The Main Challenges in Evaluating AI Agent Performance   A benchmark score is not a...",
+      "url": "https://dev.to/kami_butt_69b922ade8de012/the-main-challenges-in-evaluating-ai-agent-performance-4c4e",
       "source": "dev.to",
-      "points": 42,
-      "comments": 8,
-      "published_at": "2026-12-11T06:43:57Z",
-      "summary": "RepoChronology is a tool that visualizes how GitHub repository architectures evolve over time by analyzing commit history beyond line-level changes. This enables developers to understand architectural decisions and system evolution through an interactive narrative format.",
-      "category": "opensource",
+      "points": 46,
+      "comments": 206,
+      "published_at": "2026-12-11T21:56:41Z",
+      "summary": "The article examines fundamental challenges in creating reliable benchmarks for evaluating AI agents, arguing that simple benchmark scores don't capture real-world performance. This matters because proper evaluation metrics are critical for understanding agent capabilities and ensuring they perform reliably in production environments.",
+      "category": "research",
       "tags": [
-        "Open Source"
+        "Research",
+        "Agent"
+      ]
+    },
+    {
+      "id": "devto-5268227",
+      "title": "Three days building Colima Desk - my real story!",
+      "description": "Why I started   I run Docker on a Mac through Colima, and Colima is great, but I lived in...",
+      "url": "https://dev.to/necoz/three-days-building-colima-desk-my-real-story-528h",
+      "source": "dev.to",
+      "points": 41,
+      "comments": 6,
+      "published_at": "2026-12-15T04:12:06Z",
+      "summary": "A personal account of building Colima Desk, a tool or project related to improving the Docker experience on macOS. The story highlights practical developer challenges and iterative problem-solving.",
+      "category": "all",
+      "tags": [
+        "Business"
       ]
     },
     {
@@ -598,27 +523,11 @@
       "points": 39,
       "comments": 11,
       "published_at": "2024-01-16T22:42:30Z",
-      "summary": "Clay Foundation Model is an open-source AI model designed specifically for Earth science and environmental monitoring applications. The model democratizes access to geospatial AI capabilities for climate research and sustainability initiatives.",
-      "category": "research",
+      "summary": "Clay Foundation Model releases an open-source AI model specifically designed for Earth science and geospatial applications. This democratizes access to specialized AI capabilities for environmental monitoring and research.",
+      "category": "opensource",
       "tags": [
-        "Research",
-        "Open Source"
-      ]
-    },
-    {
-      "id": "devto-5243234",
-      "title": "The Main Challenges in Evaluating AI Agent Performance",
-      "description": "The Main Challenges in Evaluating AI Agent Performance   A benchmark score is not a...",
-      "url": "https://dev.to/kami_butt_69b922ade8de012/the-main-challenges-in-evaluating-ai-agent-performance-4c4e",
-      "source": "dev.to",
-      "points": 37,
-      "comments": 182,
-      "published_at": "2026-12-11T21:56:41Z",
-      "summary": "Evaluating AI agent performance presents unique challenges beyond traditional benchmark metrics, as scores don't capture real-world reliability and adaptability. The article discusses why standardized benchmarks may inadequately measure agent capabilities in complex scenarios.",
-      "category": "research",
-      "tags": [
-        "Research",
-        "Agent"
+        "Open Source",
+        "Research"
       ]
     },
     {
@@ -630,26 +539,11 @@
       "points": 37,
       "comments": 0,
       "published_at": "2026-07-10T06:22:06Z",
-      "summary": "China is considering restrictions on foreign access to Chinese open-source AI models, potentially fragmenting the global AI ecosystem. This regulatory move could impact international AI development collaboration and create geopolitical tensions in AI technology access.",
-      "category": "opensource",
+      "summary": "China is considering restricting foreign access to Chinese open-source AI models, potentially fragmenting the global AI ecosystem. This has significant implications for international AI collaboration and the future of open-source AI development.",
+      "category": "all",
       "tags": [
         "Open Source",
         "Business"
-      ]
-    },
-    {
-      "id": "devto-5268227",
-      "title": "Three days building Colima Desk - my real story!",
-      "description": "Why I started   I run Docker on a Mac through Colima, and Colima is great, but I lived in...",
-      "url": "https://dev.to/necoz/three-days-building-colima-desk-my-real-story-528h",
-      "source": "dev.to",
-      "points": 36,
-      "comments": 6,
-      "published_at": "2026-12-15T04:12:06Z",
-      "summary": "A developer shares their experience building Colima Desk, a Docker alternative for macOS, addressing specific pain points in their workflow. The project demonstrates community-driven solutions to developer infrastructure challenges.",
-      "category": "all",
-      "tags": [
-        "Open Source"
       ]
     },
     {
@@ -661,7 +555,7 @@
       "points": 32,
       "comments": 8,
       "published_at": "2026-12-13T02:08:18Z",
-      "summary": "NeurIPS 2026 celebrated the conference's 40th anniversary with record attendance and highlighted 10 significant papers advancing AI research. The event showcased the latest breakthroughs in machine learning and reinforced NeurIPS's position as a premier research venue.",
+      "summary": "An overview of standout research papers from NeurIPS 2026, which celebrated its 40th anniversary with record attendance and submissions. The selection provides insight into current research directions and the evolving focus of the AI research community.",
       "category": "research",
       "tags": [
         "Research"
@@ -676,7 +570,7 @@
       "points": 32,
       "comments": 12,
       "published_at": "2026-12-12T09:00:13Z",
-      "summary": "A developer built a neuroplastic AI system from scratch in pure Python that can learn and adapt dynamically without PyTorch, challenging the assumption that static pre-trained models are necessary. This approach enables models to continuously update their weights based on new data, improving adaptability.",
+      "summary": "A developer built a neuroplastic AI system from scratch using only pure Python, enabling models to learn and adapt continuously without retraining. This approach challenges the conventional paradigm of static, pre-trained models and could enable more adaptive AI systems.",
       "category": "research",
       "tags": [
         "Research",
@@ -689,10 +583,10 @@
       "description": "A mic signal with you, a colleague and a fan, and what each tool removes   Picture a voice agent...",
       "url": "https://dev.to/lovestaco/primary-speaker-isolation-voice-focus-models-for-developers-tested-hands-on-18m1",
       "source": "dev.to",
-      "points": 30,
+      "points": 31,
       "comments": 2,
       "published_at": "2026-12-14T13:49:40Z",
-      "summary": "New voice isolation models for developers enable primary speaker separation from background noise and multiple speakers, with hands-on testing showing comparative performance. These tools are essential for voice agents, conferencing software, and audio applications requiring clean signal extraction.",
+      "summary": "An analysis of voice isolation/noise cancellation models available to developers, with hands-on testing of their effectiveness in removing background noise from voice agents. This addresses a key technical challenge for deploying voice AI applications.",
       "category": "research",
       "tags": [
         "Research",
@@ -708,7 +602,7 @@
       "points": 29,
       "comments": 5,
       "published_at": "2023-11-08T12:16:09Z",
-      "summary": "Meta is partnering with Hugging Face to increase adoption of open-source AI models. This collaboration aims to democratize AI development by making Meta's models more accessible to developers and reducing dependence on proprietary platforms.",
+      "summary": "Meta partners with Hugging Face to increase adoption of open-source AI models, leveraging Hugging Face's platform to make Meta's models more accessible. This collaboration strengthens the open-source AI ecosystem and democratizes access to production-grade models.",
       "category": "opensource",
       "tags": [
         "Open Source",
@@ -724,7 +618,7 @@
       "points": 28,
       "comments": 12,
       "published_at": "2024-03-12T09:09:08Z",
-      "summary": "Legal consequences are being considered for developers of open-source AI models. This signals growing regulatory pressure on open-source AI and raises concerns about the viability of community-driven AI development.",
+      "summary": "The article discusses potential legal liability or criminal consequences for creators and distributors of open-source AI models. This raises critical questions about legal responsibility in the open-source AI space and could significantly impact the community's willingness to share models.",
       "category": "opensource",
       "tags": [
         "Open Source",
@@ -740,25 +634,10 @@
       "points": 27,
       "comments": 18,
       "published_at": "2026-12-10T08:32:30Z",
-      "summary": "An experienced entrepreneur shares lessons from 15 years of startup building in regulated industries. The article reflects on common mistakes in business development and company scaling.",
-      "category": "all",
-      "tags": [
-        "Business"
-      ]
-    },
-    {
-      "id": "devto-5234445",
-      "title": "Your browser agent needs the password. Your LLM doesn’t.",
-      "description": "How a Rust worker can fill a password from a vault, check the live form before release, and test exactly what the model saw.",
-      "url": "https://dev.to/copyleftdev/your-browser-agent-needs-the-password-your-llm-doesnt-1be3",
-      "source": "dev.to",
-      "points": 27,
-      "comments": 48,
-      "published_at": "2026-12-10T21:55:48Z",
-      "summary": "A technique is proposed for securely managing browser automation with LLMs by keeping passwords in a vault rather than exposing them to the model. This addresses security concerns in agent-based automation by implementing proper access controls.",
+      "summary": "A critique of NIST's draft AI safety guidance, arguing that its recommendations disproportionately disadvantage open-source AI development compared to closed systems. This policy concern could reshape regulatory approaches and competitiveness in the AI sector.",
       "category": "research",
       "tags": [
-        "Agent",
+        "Open Source",
         "Safety"
       ]
     },
@@ -771,11 +650,10 @@
       "points": 26,
       "comments": 6,
       "published_at": "2024-09-12T11:11:09Z",
-      "summary": "NIST's draft guidance disproportionately restricts open-source AI models compared to proprietary alternatives. The proposed regulations could disadvantage open-source development and limit community participation in AI safety research.",
-      "category": "opensource",
+      "summary": "A case study comparing table-based and graph-based data analysis approaches for identifying data quality issues, finding that graph methods detected more anomalies. This demonstrates the value of different analytical perspectives for data validation and quality assurance.",
+      "category": "research",
       "tags": [
-        "Open Source",
-        "Safety"
+        "Research"
       ]
     },
     {
@@ -787,40 +665,11 @@
       "points": 25,
       "comments": 3,
       "published_at": "2026-12-11T09:58:06Z",
-      "summary": "An observational account of data quality issues discovered in drilling operations monitoring. The narrative contrasts detection capabilities between tabular and graph-based data analysis approaches.",
-      "category": "research",
+      "summary": "Performance benchmarking of Gemma 4 E2B model running on an Intel Iris Xe laptop GPU across different power profiles, showing significant speedups for prompt processing. This demonstrates that modern language models can run efficiently on consumer hardware with varying performance trade-offs.",
+      "category": "llm",
       "tags": [
+        "LLM",
         "Research"
-      ]
-    },
-    {
-      "id": "devto-5199103",
-      "title": "Bridging IPFS and Solana with x402 and USDC payments",
-      "description": "TL;DR   I spent most of this week neck-deep in the intersection of decentralized storage and...",
-      "url": "https://dev.to/yashksaini/bridging-ipfs-and-solana-with-x402-and-usdc-payments-2ll4",
-      "source": "dev.to",
-      "points": 25,
-      "comments": 2,
-      "published_at": "2026-12-13T10:03:43Z",
-      "summary": "A technical exploration of integrating IPFS decentralized storage with Solana blockchain using x402 payments and USDC. This demonstrates emerging infrastructure for Web3-based AI and data services.",
-      "category": "research",
-      "tags": [
-        "Research"
-      ]
-    },
-    {
-      "id": "devto-5230715",
-      "title": "Taking the Leap: From Data Entry to Open Source",
-      "description": "Overview   In the first part of this series I told the short version: after school I landed...",
-      "url": "https://dev.to/startupcafe/taking-the-leap-from-data-entry-to-open-source-59bn",
-      "source": "dev.to",
-      "points": 24,
-      "comments": 0,
-      "published_at": "2026-12-11T08:00:00Z",
-      "summary": "A developer's career transition journey from data entry work to open-source contributions. The piece documents skill-building and community participation in software development.",
-      "category": "opensource",
-      "tags": [
-        "Open Source"
       ]
     },
     {
@@ -829,30 +678,14 @@
       "description": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced and performance platform profiles, three passes each. The GPU reads prompts of 64 tokens or more 1.81x to 4.01x faster than the CPU; the two generate level at balanced and performance; at low-power the GPU's speed follows the clock it holds.",
       "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2",
       "source": "dev.to",
-      "points": 23,
-      "comments": 4,
+      "points": 24,
+      "comments": 5,
       "published_at": "2026-12-11T16:32:03Z",
-      "summary": "Performance benchmarks show Google's Gemma 4 E2B model running on Intel Iris Xe GPUs in a laptop, with GPU providing significant speedups for prompt processing. This demonstrates the feasibility of running capable models on consumer hardware across different power profiles.",
-      "category": "research",
+      "summary": "Testing shows Gemma 4 E2B with extended thinking capabilities achieves performance comparable to larger models on diagram understanding tasks using only 8GB GPU memory. This demonstrates that inference-time reasoning can improve model capabilities without requiring larger model sizes.",
+      "category": "llm",
       "tags": [
         "LLM",
         "Research"
-      ]
-    },
-    {
-      "id": "devto-5250636",
-      "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
-      "description": "The ADK 2.x hello world agent on Gemma 4 E2B and E4B, served by llama.cpp on a 4 GB GTX 1650 Ti and scored by code over 200 sessions per setting. E2B answers right 199 times in 200 with two small additions: a retry for empty turns and a tool for time differences.",
-      "url": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
-      "source": "dev.to",
-      "points": 22,
-      "comments": 4,
-      "published_at": "2026-12-12T22:46:12Z",
-      "summary": "Gemma 4 E2B successfully runs agent tasks on a 4GB laptop GPU with high accuracy (199/200 correct answers). This shows smaller open-source models can handle real-world agent applications without enterprise hardware.",
-      "category": "research",
-      "tags": [
-        "LLM",
-        "Agent"
       ]
     },
     {
@@ -861,31 +694,28 @@
       "description": "With thinking on, Gemma 4 E2B answered 348 of 500 AI2D diagram questions on an 8 GB RTX 3050, against 235 with it off and level with E4B's 346. The 12B gains on charts, 318 against 285, but on diagrams it thought until the limit on 106 questions.",
       "url": "https://dev.to/gde/with-thinking-on-gemma-4-e2b-reads-diagrams-like-e4b-on-an-8-gb-gpu-52c0",
       "source": "dev.to",
-      "points": 22,
-      "comments": 9,
+      "points": 24,
+      "comments": 10,
       "published_at": "2026-12-14T14:49:10Z",
-      "summary": "Gemma 4 E2B with reasoning capabilities matches larger E4B model performance on diagram comprehension tasks using an 8GB GPU. The extended thinking feature enables better visual reasoning on consumer-grade hardware.",
-      "category": "research",
-      "tags": [
-        "LLM",
-        "Research",
-        "Image/Video"
-      ]
+      "summary": "",
+      "category": "all",
+      "tags": []
     },
     {
-      "id": "devto-5224493",
-      "title": "Audi Alteram Partem: What Readers Asked Cernis to Do Next",
-      "description": "I recently published an auditor that admits what it can't see, and asked readers what it should do...",
-      "url": "https://dev.to/kenwalger/audi-alteram-partem-what-readers-asked-cernis-to-do-next-4ogi",
+      "id": "devto-5250636",
+      "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
+      "description": "The ADK 2.x hello world agent on Gemma 4 E2B and E4B, served by llama.cpp on a 4 GB GTX 1650 Ti and scored by code over 200 sessions per setting. E2B answers right 199 times in 200 with two small additions: a retry for empty turns and a tool for time differences.",
+      "url": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
       "source": "dev.to",
-      "points": 18,
-      "comments": 3,
-      "published_at": "2026-12-10T14:07:00Z",
-      "summary": "An auditing tool is extended with capabilities to acknowledge its observational limitations and request community feedback. This represents progress toward more transparent and accountable AI systems.",
-      "category": "research",
+      "points": 22,
+      "comments": 5,
+      "published_at": "2026-12-12T22:46:12Z",
+      "summary": "Successfully ran ADK 2.x hello world agent on Gemma 4 using only a 4GB laptop GPU via llama.cpp, achieving 199/200 correct answers with minimal additions like retry logic and time tools. Demonstrates that capable agentic AI systems can run efficiently on consumer hardware, expanding accessibility for developers and reducing deployment costs.",
+      "category": "opensource",
       "tags": [
         "Agent",
-        "Safety"
+        "Open Source",
+        "LLM"
       ]
     },
     {
@@ -894,14 +724,31 @@
       "description": "A weather-and-time agent on Strands Agents 1.69.0, against Gemma 4 E2B and E4B served by llama.cpp on a 4 GB GTX 1650 Ti, scored by code over 200 runs per setting. E2B answers right 199 times in 200 with a retry for empty turns and a tool for time differences.",
       "url": "https://dev.to/gde/a-strands-agents-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-47a0",
       "source": "dev.to",
-      "points": 17,
+      "points": 20,
       "comments": 3,
       "published_at": "2026-12-14T22:57:51Z",
-      "summary": "Weather and time agents built on Gemma 4 achieve high accuracy (199/200) on a 4GB GPU using Strands Agents framework. This demonstrates that moderately-sized open-source models can reliably handle real-world multi-tool agent tasks.",
-      "category": "research",
+      "summary": "Implemented a weather-and-time agent using Strands Agents framework on Gemma 4 with a 4GB GPU, achieving 199/200 accuracy across 200 runs. Shows that production-grade agentic applications can operate on minimal hardware, making AI deployment more practical for resource-constrained environments.",
+      "category": "opensource",
       "tags": [
-        "LLM",
-        "Agent"
+        "Agent",
+        "Open Source",
+        "LLM"
+      ]
+    },
+    {
+      "id": "devto-5267297",
+      "title": "How I Stopped Job Hunting and Built a 40+ AI Employee Autonomous Company",
+      "description": "After an unexpected hiatus, I turned my autonomous software production and ERP systems into a fully self-running company. Here is what UnitBuilds is doing now.",
+      "url": "https://dev.to/unitbuilds_cc/how-i-stopped-job-hunting-and-built-a-40-ai-employee-autonomous-company-2h7o",
+      "source": "dev.to",
+      "points": 19,
+      "comments": 20,
+      "published_at": "2026-12-15T01:33:53Z",
+      "summary": "An entrepreneur converted autonomous software production and ERP systems into a self-running company called UnitBuilds after a career pause. Highlights the emerging trend of AI-powered autonomous enterprises that can operate with minimal human intervention.",
+      "category": "all",
+      "tags": [
+        "Agent",
+        "Business"
       ]
     },
     {
@@ -911,29 +758,191 @@
       "url": "https://dev.to/kidkender/two-visually-identical-strings-3x-the-llm-token-bill-the-nfc-vs-nfd-trap-3444",
       "source": "dev.to",
       "points": 17,
-      "comments": 60,
+      "comments": 65,
       "published_at": "2026-12-10T03:07:03Z",
-      "summary": "Unicode normalization differences between NFC and NFD formats cause identical-appearing strings to tokenize at 3x different rates in GPT-4o. This hidden cost variation affects billing and performance unpredictably for international users.",
-      "category": "llm",
+      "summary": "Unicode normalization differences (NFC vs NFD) can cause identical-looking strings to tokenize at vastly different costs on OpenAI's o200k tokenizer. This hidden complexity in text processing can significantly inflate LLM bills and highlights the importance of data preprocessing.",
+      "category": "openai",
       "tags": [
         "LLM",
-        "Research"
+        "Business"
       ]
     },
     {
-      "id": "devto-5246010",
-      "title": "I let an AI agent into my ERP's accounting. It couldn't move money without a human saying yes.",
-      "description": "I spent a couple of days giving an AI agent access to my ERPNext site to see how much damage it could...",
-      "url": "https://dev.to/elliot_brenya/i-let-an-ai-agent-into-my-erps-accounting-it-couldnt-move-money-without-a-human-saying-yes-38op",
+      "id": "devto-5232262",
+      "title": "Your Fine-Tune Has a Partner. Ship Them Together or Not at All.",
+      "description": "A fine-tuned model is trained against one system prompt, and the service has to send that exact text on every call. My dataset builder broke the pair without an error: it baked an old stub into 2,956 rows. This builds a check that proves the pair before you pay for a training run on Amazon Bedrock and gates every change in GitHub Actions: count the prompts, compare after the same strip, read the c",
+      "url": "https://dev.to/aws-builders/your-fine-tune-has-a-partner-ship-them-together-or-not-at-all-34po",
       "source": "dev.to",
-      "points": 17,
-      "comments": 113,
-      "published_at": "2026-12-12T08:20:31Z",
-      "summary": "An ERP system successfully restricts an AI agent's accounting access with human-approval requirements, preventing unauthorized transactions. This demonstrates practical safety guardrails for autonomous agents in critical business systems.",
+      "points": 16,
+      "comments": 2,
+      "published_at": "2026-12-10T14:45:12Z",
+      "summary": "Fine-tuned models must ship with their paired system prompt, but automated dataset building can silently break this pairing, as happened with 2,956 corrupted training rows on Amazon Bedrock. Proposes automated validation checks in CI/CD to prevent costly training runs with mismatched configurations.",
       "category": "research",
+      "tags": [
+        "LLM",
+        "Safety"
+      ]
+    },
+    {
+      "id": "devto-5242813",
+      "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
+      "description": "macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks the Chat Completions...",
+      "url": "https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3",
+      "source": "dev.to",
+      "points": 16,
+      "comments": 6,
+      "published_at": "2026-12-11T20:23:32Z",
+      "summary": "Apple's new macOS 27 fm serve enables local deployment of Apple's on-device model via Chat Completions API, with integrations for Strands agents, CLI, Python, and Rust. Expands private, on-device AI capabilities for developers building intelligent applications.",
+      "category": "opensource",
+      "tags": [
+        "Agent",
+        "Open Source",
+        "LLM"
+      ]
+    },
+    {
+      "id": "devto-5254280",
+      "title": "Your domain reputation is a startup asset (and you're probably not watching it)",
+      "description": "Last week I signed up for a well-known SaaS product. Big brand, millions of users, a serious...",
+      "url": "https://dev.to/startupcafe/your-domain-reputation-is-a-startup-asset-and-youre-probably-not-watching-it-1n3",
+      "source": "dev.to",
+      "points": 16,
+      "comments": 1,
+      "published_at": "2026-12-13T11:30:33Z",
+      "summary": "Domain reputation affects SaaS trustworthiness and email deliverability but many startups neglect monitoring it. Poor domain health can undermine product adoption and customer communications at critical growth stages.",
+      "category": "all",
+      "tags": [
+        "Business"
+      ]
+    },
+    {
+      "id": "devto-5233769",
+      "title": "15 Runs, 14 Different Answers. The Server Was Just Busy.",
+      "description": "Temperature 0 on a CPU with no graphics card. Alone, the server repeated itself exactly. Changing a batch setting, the thread count or the machine changed the answer, and with three other requests running, 15 runs gave 14 different answers.",
+      "url": "https://dev.to/deavgprime/15-runs-14-different-answers-the-server-was-just-busy-3468",
+      "source": "dev.to",
+      "points": 14,
+      "comments": 5,
+      "published_at": "2026-12-11T06:19:30Z",
+      "summary": "Temperature 0 on a CPU-only server produced 14 different answers across 15 runs when computational load varied, contradicting the conventional wisdom that temperature 0 guarantees deterministic outputs. Reveals that server conditions and resource constraints, not just model settings, affect reproducibility.",
+      "category": "research",
+      "tags": [
+        "Research",
+        "LLM"
+      ]
+    },
+    {
+      "id": "devto-5233668",
+      "title": "One Prompt, 1,000 Runs, 80 Different Answers. At Temperature 0.",
+      "description": "Setting temperature to 0 was the standard advice for getting the same answer twice from a language model. Measurements published in 2025 and 2026 show it does not always, and Anthropic, OpenAI and Google are removing or ignoring the setting on their newest models. Here is what each source says, how the effect works, and what is not public.",
+      "url": "https://dev.to/deavgprime/one-prompt-1000-runs-80-different-answers-at-temperature-0-7le",
+      "source": "dev.to",
+      "points": 11,
+      "comments": 4,
+      "published_at": "2026-12-11T06:19:06Z",
+      "summary": "Despite temperature 0 being standard guidance for deterministic outputs, recent measurements show it fails to produce identical answers across runs on latest models from Anthropic, OpenAI, and Google. These companies are removing or deprecating the setting, signaling a shift in how LLM determinism is approached.",
+      "category": "research",
+      "tags": [
+        "Research",
+        "LLM",
+        "Safety"
+      ]
+    },
+    {
+      "id": "devto-5226326",
+      "title": "Reinventando a Roda: criando um gerador embeddings do zero em C#",
+      "description": "For the English version, click here. Prefere ouvir? Acesse esse episódio diretamente do podcast Posts...",
+      "url": "https://dev.to/angelobelchior/reinventando-a-roda-criando-um-gerador-embeddings-do-zero-em-c-187j",
+      "source": "dev.to",
+      "points": 10,
+      "comments": 0,
+      "published_at": "2026-12-09T23:29:04Z",
+      "summary": "Portuguese-language article about building an embeddings generator from scratch in C# using FastAPI and PyTorch. Demonstrates implementing machine learning infrastructure components in alternative languages and frameworks.",
+      "category": "research",
+      "tags": [
+        "Research",
+        "LLM"
+      ]
+    },
+    {
+      "id": "devto-5233182",
+      "title": "Fine-tuning vs RAG on a 135M model: what I measured, and why retrieval made it worse",
+      "description": "I built Fine-tune Studio with FastAPI and PyTorch, then compared four ways to answer questions about...",
+      "url": "https://dev.to/diya730/fine-tuning-vs-rag-on-a-135m-model-what-i-measured-and-why-retrieval-made-it-worse-4lmm",
+      "source": "dev.to",
+      "points": 8,
+      "comments": 7,
+      "published_at": "2026-12-10T17:17:21Z",
+      "summary": "Comparative study of fine-tuning vs RAG on a 135M parameter model found that retrieval-augmented generation actually worsened performance compared to fine-tuning alone. Questions the conventional wisdom that RAG is universally superior and highlights the importance of empirical testing.",
+      "category": "research",
+      "tags": [
+        "Research",
+        "LLM"
+      ]
+    },
+    {
+      "id": "devto-5233849",
+      "title": "AI Remembered the Requirements. I Remembered the Reason Behind Them.",
+      "description": "Yesterday, AI suggested several times that I add a sentence to a tool description. I chose not to....",
+      "url": "https://dev.to/matthewhou/ai-remembered-the-requirements-i-remembered-the-reason-behind-them-i1j",
+      "source": "dev.to",
+      "points": 8,
+      "comments": 13,
+      "published_at": "2026-12-10T19:52:11Z",
+      "summary": "An AI assistant repeatedly suggested tool description changes that technically met requirements but missed the deeper intent and reasoning behind those requirements. Illustrates the importance of human judgment in validating AI suggestions beyond surface-level compliance.",
+      "category": "all",
       "tags": [
         "Agent",
         "Safety"
+      ]
+    },
+    {
+      "id": "devto-5232736",
+      "title": "I Compared 4 LLMs on the Same 100 Real-World Tasks. The Cheapest Model Wasn't Necessarily the Best.",
+      "description": "GPT vs Gemini vs Claude vs an Open-Source Model: A practical benchmark of accuracy, latency, token...",
+      "url": "https://dev.to/katul1512/i-compared-4-llms-on-the-same-100-real-world-tasks-the-cheapest-model-wasnt-necessarily-the-best-1ma2",
+      "source": "dev.to",
+      "points": 7,
+      "comments": 6,
+      "published_at": "2026-12-10T15:48:46Z",
+      "summary": "Benchmarked GPT-4, Gemini, Claude, and an open-source model on 100 real-world tasks, finding that the cheapest option wasn't always most accurate or fastest. Demonstrates the value of practical empirical testing for model selection rather than relying on vendor claims or unit economics alone.",
+      "category": "research",
+      "tags": [
+        "Research",
+        "LLM"
+      ]
+    },
+    {
+      "id": "devto-5178098",
+      "title": "How We Built an AI Context Layer for Dozens of Services",
+      "description": "We have dozens of services. Data flows through several of them, and the services belong to different...",
+      "url": "https://dev.to/astronaut27/how-we-built-an-ai-context-layer-for-dozens-of-services-427f",
+      "source": "dev.to",
+      "points": 6,
+      "comments": 5,
+      "published_at": "2026-12-11T08:57:30Z",
+      "summary": "Built an AI context layer abstracting data flow across dozens of services with different ownership and architectures. Shows how to implement AI-powered orchestration across complex microservice ecosystems.",
+      "category": "all",
+      "tags": [
+        "Agent",
+        "LLM"
+      ]
+    },
+    {
+      "id": "hn-34521042",
+      "title": "Show HN: Genome - AI based Instagram post generation tool",
+      "description": "",
+      "url": "https://genome.build",
+      "source": "genome.build",
+      "points": 6,
+      "comments": 0,
+      "published_at": "2023-01-25T17:13:26Z",
+      "summary": "AI-powered tool for automatically generating Instagram posts using generative models. Demonstrates practical application of AI for content creation workflows in social media.",
+      "category": "all",
+      "tags": [
+        "LLM",
+        "Image/Video",
+        "Business"
       ]
     }
   ]
